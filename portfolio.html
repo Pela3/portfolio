@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Palacios · Técnico en programación</title>
+<meta name="description" content="Lucas Gabriel Palacios Segovia, técnico en programación en Argentina. Páginas web, sistemas de pedidos online y apps para negocios. Disponible para freelance.">
+<meta name="theme-color" content="#14213a">
+<style>
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/instrument-serif-400-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/instrument-serif-400-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+A720-A7FF}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url("fonts/instrument-serif-400-italic-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/geist-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/geist-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+A720-A7FF}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/geist-mono-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/geist-mono-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+A720-A7FF}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/archivo-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/archivo-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+A720-A7FF}
+
+:root{
+  --tapa:#14213a; --tapa-2:#1c2c4b; --tapa-linea:#2b3c5e; --tapa-texto:#c9d1e0;
+  --oro:#c9a45c;
+  --papel:#f3efe4; --papel-2:#e9e3d3; --papel-linea:#d8d0bc;
+  --tinta:#1c2433; --suave:#535c6c;
+  --azul:#1f4f86; --bordo:#8a2b3a; --verde:#2c6a48; --ocre:#74500a;
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"Geist",system-ui,sans-serif;
+  --mono:"Geist Mono",ui-monospace,monospace;
+  --sello:"Archivo","Geist",sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scrollbar-color:var(--tapa-linea) var(--tapa);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--sans);color:var(--tinta);background:var(--tapa);
+  -webkit-font-smoothing:antialiased;line-height:1.5;font-variant-numeric:tabular-nums}
+::selection{background:var(--azul);color:var(--papel)}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--oro);outline-offset:3px;border-radius:2px}
+.papel :focus-visible{outline-color:var(--bordo)}
+img{display:block;max-width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- barra ---------- */
+.barra{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;
+  padding:16px clamp(16px,4vw,48px);background:rgba(20,33,58,.9);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--tapa-linea);color:var(--tapa-texto)}
+.marca{font-weight:600;font-size:15px;color:#fff;text-decoration:none;letter-spacing:.01em}
+.marca span{color:var(--oro)}
+.barra nav ul{display:flex;gap:28px;list-style:none}
+.barra nav a{font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--tapa-texto);transition:color .2s}
+.barra nav a:hover{color:#fff}
+.idioma{display:flex;border:1px solid var(--tapa-linea);border-radius:999px;padding:3px}
+.idioma button{font:600 12px/1 var(--mono);letter-spacing:.1em;color:var(--tapa-texto);background:none;border:0;border-radius:999px;padding:7px 11px;cursor:pointer;transition:background .2s,color .2s}
+.idioma button[aria-pressed="true"]{background:var(--papel);color:var(--tapa)}
+.idioma button:not([aria-pressed="true"]):hover{color:#fff}
+
+/* ---------- libro / pliegos ---------- */
+main{padding:clamp(20px,4vw,56px) clamp(12px,3vw,40px) 80px}
+.pliego{position:relative;max-width:1240px;margin:0 auto 56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  border-radius:10px;overflow:hidden;box-shadow:0 2px 0 rgba(0,0,0,.25),0 40px 80px -30px rgba(0,0,0,.65);scroll-margin-top:90px}
+.papel{min-width:0;position:relative;padding:clamp(24px,3.4vw,46px);min-height:640px;display:flex;flex-direction:column;background-color:var(--papel);
+  container-type:inline-size;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='160' viewBox='0 0 320 160'%3E%3Cg fill='none' stroke-width='.6' opacity='.11'%3E%3Cpath d='M0,80.0 L4,82.0 L8,84.1 L12,86.1 L16,88.0 L20,89.9 L24,91.8 L28,93.6 L32,95.3 L36,96.9 L40,98.4 L44,99.8 L48,101.0 L52,102.2 L56,103.2 L60,104.0 L64,104.7 L68,105.3 L72,105.7 L76,105.9 L80,106.0 L84,105.9 L88,105.7 L92,105.3 L96,104.7 L100,104.0 L104,103.2 L108,102.2 L112,101.0 L116,99.8 L120,98.4 L124,96.9 L128,95.3 L132,93.6 L136,91.8 L140,89.9 L144,88.0 L148,86.1 L152,84.1 L156,82.0 L160,80.0 L164,78.0 L168,75.9 L172,73.9 L176,72.0 L180,70.1 L184,68.2 L188,66.4 L192,64.7 L196,63.1 L200,61.6 L204,60.2 L208,59.0 L212,57.8 L216,56.8 L220,56.0 L224,55.3 L228,54.7 L232,54.3 L236,54.1 L240,54.0 L244,54.1 L248,54.3 L252,54.7 L256,55.3 L260,56.0 L264,56.8 L268,57.8 L272,59.0 L276,60.2 L280,61.6 L284,63.1 L288,64.7 L292,66.4 L296,68.2 L300,70.1 L304,72.0 L308,73.9 L312,75.9 L316,78.0 L320,80.0' stroke='%231f4f86' /%3E%3Cpath d='M0,95.3 L4,96.9 L8,98.4 L12,99.8 L16,101.0 L20,102.2 L24,103.2 L28,104.0 L32,104.7 L36,105.3 L40,105.7 L44,105.9 L48,106.0 L52,105.9 L56,105.7 L60,105.3 L64,104.7 L68,104.0 L72,103.2 L76,102.2 L80,101.0 L84,99.8 L88,98.4 L92,96.9 L96,95.3 L100,93.6 L104,91.8 L108,89.9 L112,88.0 L116,86.1 L120,84.1 L124,82.0 L128,80.0 L132,78.0 L136,75.9 L140,73.9 L144,72.0 L148,70.1 L152,68.2 L156,66.4 L160,64.7 L164,63.1 L168,61.6 L172,60.2 L176,59.0 L180,57.8 L184,56.8 L188,56.0 L192,55.3 L196,54.7 L200,54.3 L204,54.1 L208,54.0 L212,54.1 L216,54.3 L220,54.7 L224,55.3 L228,56.0 L232,56.8 L236,57.8 L240,59.0 L244,60.2 L248,61.6 L252,63.1 L256,64.7 L260,66.4 L264,68.2 L268,70.1 L272,72.0 L276,73.9 L280,75.9 L284,78.0 L288,80.0 L292,82.0 L296,84.1 L300,86.1 L304,88.0 L308,89.9 L312,91.8 L316,93.6 L320,95.3' stroke='%231f4f86' /%3E%3Cpath d='M0,104.7 L4,105.3 L8,105.7 L12,105.9 L16,106.0 L20,105.9 L24,105.7 L28,105.3 L32,104.7 L36,104.0 L40,103.2 L44,102.2 L48,101.0 L52,99.8 L56,98.4 L60,96.9 L64,95.3 L68,93.6 L72,91.8 L76,89.9 L80,88.0 L84,86.1 L88,84.1 L92,82.0 L96,80.0 L100,78.0 L104,75.9 L108,73.9 L112,72.0 L116,70.1 L120,68.2 L124,66.4 L128,64.7 L132,63.1 L136,61.6 L140,60.2 L144,59.0 L148,57.8 L152,56.8 L156,56.0 L160,55.3 L164,54.7 L168,54.3 L172,54.1 L176,54.0 L180,54.1 L184,54.3 L188,54.7 L192,55.3 L196,56.0 L200,56.8 L204,57.8 L208,59.0 L212,60.2 L216,61.6 L220,63.1 L224,64.7 L228,66.4 L232,68.2 L236,70.1 L240,72.0 L244,73.9 L248,75.9 L252,78.0 L256,80.0 L260,82.0 L264,84.1 L268,86.1 L272,88.0 L276,89.9 L280,91.8 L284,93.6 L288,95.3 L292,96.9 L296,98.4 L300,99.8 L304,101.0 L308,102.2 L312,103.2 L316,104.0 L320,104.7' stroke='%231f4f86' /%3E%3Cpath d='M0,104.7 L4,104.0 L8,103.2 L12,102.2 L16,101.0 L20,99.8 L24,98.4 L28,96.9 L32,95.3 L36,93.6 L40,91.8 L44,89.9 L48,88.0 L52,86.1 L56,84.1 L60,82.0 L64,80.0 L68,78.0 L72,75.9 L76,73.9 L80,72.0 L84,70.1 L88,68.2 L92,66.4 L96,64.7 L100,63.1 L104,61.6 L108,60.2 L112,59.0 L116,57.8 L120,56.8 L124,56.0 L128,55.3 L132,54.7 L136,54.3 L140,54.1 L144,54.0 L148,54.1 L152,54.3 L156,54.7 L160,55.3 L164,56.0 L168,56.8 L172,57.8 L176,59.0 L180,60.2 L184,61.6 L188,63.1 L192,64.7 L196,66.4 L200,68.2 L204,70.1 L208,72.0 L212,73.9 L216,75.9 L220,78.0 L224,80.0 L228,82.0 L232,84.1 L236,86.1 L240,88.0 L244,89.9 L248,91.8 L252,93.6 L256,95.3 L260,96.9 L264,98.4 L268,99.8 L272,101.0 L276,102.2 L280,103.2 L284,104.0 L288,104.7 L292,105.3 L296,105.7 L300,105.9 L304,106.0 L308,105.9 L312,105.7 L316,105.3 L320,104.7' stroke='%231f4f86' /%3E%3Cpath d='M0,95.3 L4,93.6 L8,91.8 L12,89.9 L16,88.0 L20,86.1 L24,84.1 L28,82.0 L32,80.0 L36,78.0 L40,75.9 L44,73.9 L48,72.0 L52,70.1 L56,68.2 L60,66.4 L64,64.7 L68,63.1 L72,61.6 L76,60.2 L80,59.0 L84,57.8 L88,56.8 L92,56.0 L96,55.3 L100,54.7 L104,54.3 L108,54.1 L112,54.0 L116,54.1 L120,54.3 L124,54.7 L128,55.3 L132,56.0 L136,56.8 L140,57.8 L144,59.0 L148,60.2 L152,61.6 L156,63.1 L160,64.7 L164,66.4 L168,68.2 L172,70.1 L176,72.0 L180,73.9 L184,75.9 L188,78.0 L192,80.0 L196,82.0 L200,84.1 L204,86.1 L208,88.0 L212,89.9 L216,91.8 L220,93.6 L224,95.3 L228,96.9 L232,98.4 L236,99.8 L240,101.0 L244,102.2 L248,103.2 L252,104.0 L256,104.7 L260,105.3 L264,105.7 L268,105.9 L272,106.0 L276,105.9 L280,105.7 L284,105.3 L288,104.7 L292,104.0 L296,103.2 L300,102.2 L304,101.0 L308,99.8 L312,98.4 L316,96.9 L320,95.3' stroke='%231f4f86' /%3E%3Cpath d='M0,80.0 L4,78.0 L8,75.9 L12,73.9 L16,72.0 L20,70.1 L24,68.2 L28,66.4 L32,64.7 L36,63.1 L40,61.6 L44,60.2 L48,59.0 L52,57.8 L56,56.8 L60,56.0 L64,55.3 L68,54.7 L72,54.3 L76,54.1 L80,54.0 L84,54.1 L88,54.3 L92,54.7 L96,55.3 L100,56.0 L104,56.8 L108,57.8 L112,59.0 L116,60.2 L120,61.6 L124,63.1 L128,64.7 L132,66.4 L136,68.2 L140,70.1 L144,72.0 L148,73.9 L152,75.9 L156,78.0 L160,80.0 L164,82.0 L168,84.1 L172,86.1 L176,88.0 L180,89.9 L184,91.8 L188,93.6 L192,95.3 L196,96.9 L200,98.4 L204,99.8 L208,101.0 L212,102.2 L216,103.2 L220,104.0 L224,104.7 L228,105.3 L232,105.7 L236,105.9 L240,106.0 L244,105.9 L248,105.7 L252,105.3 L256,104.7 L260,104.0 L264,103.2 L268,102.2 L272,101.0 L276,99.8 L280,98.4 L284,96.9 L288,95.3 L292,93.6 L296,91.8 L300,89.9 L304,88.0 L308,86.1 L312,84.1 L316,82.0 L320,80.0' stroke='%231f4f86' /%3E%3Cpath d='M0,64.7 L4,63.1 L8,61.6 L12,60.2 L16,59.0 L20,57.8 L24,56.8 L28,56.0 L32,55.3 L36,54.7 L40,54.3 L44,54.1 L48,54.0 L52,54.1 L56,54.3 L60,54.7 L64,55.3 L68,56.0 L72,56.8 L76,57.8 L80,59.0 L84,60.2 L88,61.6 L92,63.1 L96,64.7 L100,66.4 L104,68.2 L108,70.1 L112,72.0 L116,73.9 L120,75.9 L124,78.0 L128,80.0 L132,82.0 L136,84.1 L140,86.1 L144,88.0 L148,89.9 L152,91.8 L156,93.6 L160,95.3 L164,96.9 L168,98.4 L172,99.8 L176,101.0 L180,102.2 L184,103.2 L188,104.0 L192,104.7 L196,105.3 L200,105.7 L204,105.9 L208,106.0 L212,105.9 L216,105.7 L220,105.3 L224,104.7 L228,104.0 L232,103.2 L236,102.2 L240,101.0 L244,99.8 L248,98.4 L252,96.9 L256,95.3 L260,93.6 L264,91.8 L268,89.9 L272,88.0 L276,86.1 L280,84.1 L284,82.0 L288,80.0 L292,78.0 L296,75.9 L300,73.9 L304,72.0 L308,70.1 L312,68.2 L316,66.4 L320,64.7' stroke='%231f4f86' /%3E%3Cpath d='M0,55.3 L4,54.7 L8,54.3 L12,54.1 L16,54.0 L20,54.1 L24,54.3 L28,54.7 L32,55.3 L36,56.0 L40,56.8 L44,57.8 L48,59.0 L52,60.2 L56,61.6 L60,63.1 L64,64.7 L68,66.4 L72,68.2 L76,70.1 L80,72.0 L84,73.9 L88,75.9 L92,78.0 L96,80.0 L100,82.0 L104,84.1 L108,86.1 L112,88.0 L116,89.9 L120,91.8 L124,93.6 L128,95.3 L132,96.9 L136,98.4 L140,99.8 L144,101.0 L148,102.2 L152,103.2 L156,104.0 L160,104.7 L164,105.3 L168,105.7 L172,105.9 L176,106.0 L180,105.9 L184,105.7 L188,105.3 L192,104.7 L196,104.0 L200,103.2 L204,102.2 L208,101.0 L212,99.8 L216,98.4 L220,96.9 L224,95.3 L228,93.6 L232,91.8 L236,89.9 L240,88.0 L244,86.1 L248,84.1 L252,82.0 L256,80.0 L260,78.0 L264,75.9 L268,73.9 L272,72.0 L276,70.1 L280,68.2 L284,66.4 L288,64.7 L292,63.1 L296,61.6 L300,60.2 L304,59.0 L308,57.8 L312,56.8 L316,56.0 L320,55.3' stroke='%231f4f86' /%3E%3Cpath d='M0,55.3 L4,56.0 L8,56.8 L12,57.8 L16,59.0 L20,60.2 L24,61.6 L28,63.1 L32,64.7 L36,66.4 L40,68.2 L44,70.1 L48,72.0 L52,73.9 L56,75.9 L60,78.0 L64,80.0 L68,82.0 L72,84.1 L76,86.1 L80,88.0 L84,89.9 L88,91.8 L92,93.6 L96,95.3 L100,96.9 L104,98.4 L108,99.8 L112,101.0 L116,102.2 L120,103.2 L124,104.0 L128,104.7 L132,105.3 L136,105.7 L140,105.9 L144,106.0 L148,105.9 L152,105.7 L156,105.3 L160,104.7 L164,104.0 L168,103.2 L172,102.2 L176,101.0 L180,99.8 L184,98.4 L188,96.9 L192,95.3 L196,93.6 L200,91.8 L204,89.9 L208,88.0 L212,86.1 L216,84.1 L220,82.0 L224,80.0 L228,78.0 L232,75.9 L236,73.9 L240,72.0 L244,70.1 L248,68.2 L252,66.4 L256,64.7 L260,63.1 L264,61.6 L268,60.2 L272,59.0 L276,57.8 L280,56.8 L284,56.0 L288,55.3 L292,54.7 L296,54.3 L300,54.1 L304,54.0 L308,54.1 L312,54.3 L316,54.7 L320,55.3' stroke='%231f4f86' /%3E%3Cpath d='M0,64.7 L4,66.4 L8,68.2 L12,70.1 L16,72.0 L20,73.9 L24,75.9 L28,78.0 L32,80.0 L36,82.0 L40,84.1 L44,86.1 L48,88.0 L52,89.9 L56,91.8 L60,93.6 L64,95.3 L68,96.9 L72,98.4 L76,99.8 L80,101.0 L84,102.2 L88,103.2 L92,104.0 L96,104.7 L100,105.3 L104,105.7 L108,105.9 L112,106.0 L116,105.9 L120,105.7 L124,105.3 L128,104.7 L132,104.0 L136,103.2 L140,102.2 L144,101.0 L148,99.8 L152,98.4 L156,96.9 L160,95.3 L164,93.6 L168,91.8 L172,89.9 L176,88.0 L180,86.1 L184,84.1 L188,82.0 L192,80.0 L196,78.0 L200,75.9 L204,73.9 L208,72.0 L212,70.1 L216,68.2 L220,66.4 L224,64.7 L228,63.1 L232,61.6 L236,60.2 L240,59.0 L244,57.8 L248,56.8 L252,56.0 L256,55.3 L260,54.7 L264,54.3 L268,54.1 L272,54.0 L276,54.1 L280,54.3 L284,54.7 L288,55.3 L292,56.0 L296,56.8 L300,57.8 L304,59.0 L308,60.2 L312,61.6 L316,63.1 L320,64.7' stroke='%231f4f86' /%3E%3Cpath d='M0,87.9 L4,89.6 L8,91.1 L12,92.3 L16,93.2 L20,93.8 L24,94.0 L28,93.9 L32,93.4 L36,92.6 L40,91.6 L44,90.2 L48,88.5 L52,86.7 L56,84.7 L60,82.6 L64,80.4 L68,78.2 L72,76.1 L76,74.0 L80,72.1 L84,70.4 L88,68.9 L92,67.7 L96,66.8 L100,66.2 L104,66.0 L108,66.1 L112,66.6 L116,67.4 L120,68.4 L124,69.8 L128,71.5 L132,73.3 L136,75.3 L140,77.4 L144,79.6 L148,81.8 L152,83.9 L156,86.0 L160,87.9 L164,89.6 L168,91.1 L172,92.3 L176,93.2 L180,93.8 L184,94.0 L188,93.9 L192,93.4 L196,92.6 L200,91.6 L204,90.2 L208,88.5 L212,86.7 L216,84.7 L220,82.6 L224,80.4 L228,78.2 L232,76.1 L236,74.0 L240,72.1 L244,70.4 L248,68.9 L252,67.7 L256,66.8 L260,66.2 L264,66.0 L268,66.1 L272,66.6 L276,67.4 L280,68.4 L284,69.8 L288,71.5 L292,73.3 L296,75.3 L300,77.4 L304,79.6 L308,81.8 L312,83.9 L316,86.0 L320,87.9' stroke='%238a2b3a' /%3E%3Cpath d='M0,93.8 L4,94.0 L8,93.9 L12,93.4 L16,92.6 L20,91.6 L24,90.2 L28,88.5 L32,86.7 L36,84.7 L40,82.6 L44,80.4 L48,78.2 L52,76.1 L56,74.0 L60,72.1 L64,70.4 L68,68.9 L72,67.7 L76,66.8 L80,66.2 L84,66.0 L88,66.1 L92,66.6 L96,67.4 L100,68.4 L104,69.8 L108,71.5 L112,73.3 L116,75.3 L120,77.4 L124,79.6 L128,81.8 L132,83.9 L136,86.0 L140,87.9 L144,89.6 L148,91.1 L152,92.3 L156,93.2 L160,93.8 L164,94.0 L168,93.9 L172,93.4 L176,92.6 L180,91.6 L184,90.2 L188,88.5 L192,86.7 L196,84.7 L200,82.6 L204,80.4 L208,78.2 L212,76.1 L216,74.0 L220,72.1 L224,70.4 L228,68.9 L232,67.7 L236,66.8 L240,66.2 L244,66.0 L248,66.1 L252,66.6 L256,67.4 L260,68.4 L264,69.8 L268,71.5 L272,73.3 L276,75.3 L280,77.4 L284,79.6 L288,81.8 L292,83.9 L296,86.0 L300,87.9 L304,89.6 L308,91.1 L312,92.3 L316,93.2 L320,93.8' stroke='%238a2b3a' /%3E%3Cpath d='M0,91.6 L4,90.2 L8,88.5 L12,86.7 L16,84.7 L20,82.6 L24,80.4 L28,78.2 L32,76.1 L36,74.0 L40,72.1 L44,70.4 L48,68.9 L52,67.7 L56,66.8 L60,66.2 L64,66.0 L68,66.1 L72,66.6 L76,67.4 L80,68.4 L84,69.8 L88,71.5 L92,73.3 L96,75.3 L100,77.4 L104,79.6 L108,81.8 L112,83.9 L116,86.0 L120,87.9 L124,89.6 L128,91.1 L132,92.3 L136,93.2 L140,93.8 L144,94.0 L148,93.9 L152,93.4 L156,92.6 L160,91.6 L164,90.2 L168,88.5 L172,86.7 L176,84.7 L180,82.6 L184,80.4 L188,78.2 L192,76.1 L196,74.0 L200,72.1 L204,70.4 L208,68.9 L212,67.7 L216,66.8 L220,66.2 L224,66.0 L228,66.1 L232,66.6 L236,67.4 L240,68.4 L244,69.8 L248,71.5 L252,73.3 L256,75.3 L260,77.4 L264,79.6 L268,81.8 L272,83.9 L276,86.0 L280,87.9 L284,89.6 L288,91.1 L292,92.3 L296,93.2 L300,93.8 L304,94.0 L308,93.9 L312,93.4 L316,92.6 L320,91.6' stroke='%238a2b3a' /%3E%3Cpath d='M0,82.6 L4,80.4 L8,78.2 L12,76.1 L16,74.0 L20,72.1 L24,70.4 L28,68.9 L32,67.7 L36,66.8 L40,66.2 L44,66.0 L48,66.1 L52,66.6 L56,67.4 L60,68.4 L64,69.8 L68,71.5 L72,73.3 L76,75.3 L80,77.4 L84,79.6 L88,81.8 L92,83.9 L96,86.0 L100,87.9 L104,89.6 L108,91.1 L112,92.3 L116,93.2 L120,93.8 L124,94.0 L128,93.9 L132,93.4 L136,92.6 L140,91.6 L144,90.2 L148,88.5 L152,86.7 L156,84.7 L160,82.6 L164,80.4 L168,78.2 L172,76.1 L176,74.0 L180,72.1 L184,70.4 L188,68.9 L192,67.7 L196,66.8 L200,66.2 L204,66.0 L208,66.1 L212,66.6 L216,67.4 L220,68.4 L224,69.8 L228,71.5 L232,73.3 L236,75.3 L240,77.4 L244,79.6 L248,81.8 L252,83.9 L256,86.0 L260,87.9 L264,89.6 L268,91.1 L272,92.3 L276,93.2 L280,93.8 L284,94.0 L288,93.9 L292,93.4 L296,92.6 L300,91.6 L304,90.2 L308,88.5 L312,86.7 L316,84.7 L320,82.6' stroke='%238a2b3a' /%3E%3Cpath d='M0,72.1 L4,70.4 L8,68.9 L12,67.7 L16,66.8 L20,66.2 L24,66.0 L28,66.1 L32,66.6 L36,67.4 L40,68.4 L44,69.8 L48,71.5 L52,73.3 L56,75.3 L60,77.4 L64,79.6 L68,81.8 L72,83.9 L76,86.0 L80,87.9 L84,89.6 L88,91.1 L92,92.3 L96,93.2 L100,93.8 L104,94.0 L108,93.9 L112,93.4 L116,92.6 L120,91.6 L124,90.2 L128,88.5 L132,86.7 L136,84.7 L140,82.6 L144,80.4 L148,78.2 L152,76.1 L156,74.0 L160,72.1 L164,70.4 L168,68.9 L172,67.7 L176,66.8 L180,66.2 L184,66.0 L188,66.1 L192,66.6 L196,67.4 L200,68.4 L204,69.8 L208,71.5 L212,73.3 L216,75.3 L220,77.4 L224,79.6 L228,81.8 L232,83.9 L236,86.0 L240,87.9 L244,89.6 L248,91.1 L252,92.3 L256,93.2 L260,93.8 L264,94.0 L268,93.9 L272,93.4 L276,92.6 L280,91.6 L284,90.2 L288,88.5 L292,86.7 L296,84.7 L300,82.6 L304,80.4 L308,78.2 L312,76.1 L316,74.0 L320,72.1' stroke='%238a2b3a' /%3E%3Cpath d='M0,66.2 L4,66.0 L8,66.1 L12,66.6 L16,67.4 L20,68.4 L24,69.8 L28,71.5 L32,73.3 L36,75.3 L40,77.4 L44,79.6 L48,81.8 L52,83.9 L56,86.0 L60,87.9 L64,89.6 L68,91.1 L72,92.3 L76,93.2 L80,93.8 L84,94.0 L88,93.9 L92,93.4 L96,92.6 L100,91.6 L104,90.2 L108,88.5 L112,86.7 L116,84.7 L120,82.6 L124,80.4 L128,78.2 L132,76.1 L136,74.0 L140,72.1 L144,70.4 L148,68.9 L152,67.7 L156,66.8 L160,66.2 L164,66.0 L168,66.1 L172,66.6 L176,67.4 L180,68.4 L184,69.8 L188,71.5 L192,73.3 L196,75.3 L200,77.4 L204,79.6 L208,81.8 L212,83.9 L216,86.0 L220,87.9 L224,89.6 L228,91.1 L232,92.3 L236,93.2 L240,93.8 L244,94.0 L248,93.9 L252,93.4 L256,92.6 L260,91.6 L264,90.2 L268,88.5 L272,86.7 L276,84.7 L280,82.6 L284,80.4 L288,78.2 L292,76.1 L296,74.0 L300,72.1 L304,70.4 L308,68.9 L312,67.7 L316,66.8 L320,66.2' stroke='%238a2b3a' /%3E%3Cpath d='M0,68.4 L4,69.8 L8,71.5 L12,73.3 L16,75.3 L20,77.4 L24,79.6 L28,81.8 L32,83.9 L36,86.0 L40,87.9 L44,89.6 L48,91.1 L52,92.3 L56,93.2 L60,93.8 L64,94.0 L68,93.9 L72,93.4 L76,92.6 L80,91.6 L84,90.2 L88,88.5 L92,86.7 L96,84.7 L100,82.6 L104,80.4 L108,78.2 L112,76.1 L116,74.0 L120,72.1 L124,70.4 L128,68.9 L132,67.7 L136,66.8 L140,66.2 L144,66.0 L148,66.1 L152,66.6 L156,67.4 L160,68.4 L164,69.8 L168,71.5 L172,73.3 L176,75.3 L180,77.4 L184,79.6 L188,81.8 L192,83.9 L196,86.0 L200,87.9 L204,89.6 L208,91.1 L212,92.3 L216,93.2 L220,93.8 L224,94.0 L228,93.9 L232,93.4 L236,92.6 L240,91.6 L244,90.2 L248,88.5 L252,86.7 L256,84.7 L260,82.6 L264,80.4 L268,78.2 L272,76.1 L276,74.0 L280,72.1 L284,70.4 L288,68.9 L292,67.7 L296,66.8 L300,66.2 L304,66.0 L308,66.1 L312,66.6 L316,67.4 L320,68.4' stroke='%238a2b3a' /%3E%3Cpath d='M0,77.4 L4,79.6 L8,81.8 L12,83.9 L16,86.0 L20,87.9 L24,89.6 L28,91.1 L32,92.3 L36,93.2 L40,93.8 L44,94.0 L48,93.9 L52,93.4 L56,92.6 L60,91.6 L64,90.2 L68,88.5 L72,86.7 L76,84.7 L80,82.6 L84,80.4 L88,78.2 L92,76.1 L96,74.0 L100,72.1 L104,70.4 L108,68.9 L112,67.7 L116,66.8 L120,66.2 L124,66.0 L128,66.1 L132,66.6 L136,67.4 L140,68.4 L144,69.8 L148,71.5 L152,73.3 L156,75.3 L160,77.4 L164,79.6 L168,81.8 L172,83.9 L176,86.0 L180,87.9 L184,89.6 L188,91.1 L192,92.3 L196,93.2 L200,93.8 L204,94.0 L208,93.9 L212,93.4 L216,92.6 L220,91.6 L224,90.2 L228,88.5 L232,86.7 L236,84.7 L240,82.6 L244,80.4 L248,78.2 L252,76.1 L256,74.0 L260,72.1 L264,70.4 L268,68.9 L272,67.7 L276,66.8 L280,66.2 L284,66.0 L288,66.1 L292,66.6 L296,67.4 L300,68.4 L304,69.8 L308,71.5 L312,73.3 L316,75.3 L320,77.4' stroke='%238a2b3a' /%3E%3C/g%3E%3C/svg%3E"),linear-gradient(180deg,rgba(255,255,255,.35),transparent 40%);
+  background-size:320px 160px,auto}
+.papel.izq{box-shadow:inset -28px 0 36px -30px rgba(20,33,58,.45)}
+.papel.der{box-shadow:inset 28px 0 36px -30px rgba(20,33,58,.45)}
+.pliego::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(20,33,58,.18)}
+.enc{display:flex;justify-content:space-between;gap:16px;font:500 11px/1.3 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+.enc b{color:var(--tinta);font-weight:600}
+.folio{margin-top:auto;padding-top:22px;display:flex;justify-content:space-between;font:500 11px var(--mono);letter-spacing:.16em;color:var(--suave)}
+
+/* ---------- página de datos ---------- */
+.datos{display:grid;grid-template-columns:minmax(150px,200px) minmax(0,1fr);gap:clamp(18px,2.6vw,32px);margin-top:28px}
+.foto{aspect-ratio:4/5;border-radius:4px;background:linear-gradient(170deg,#d9dce1,#b8bfc9);display:grid;place-items:center;
+  font:500 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#3c4555;border:1px solid var(--papel-linea);position:relative;overflow:hidden}
+.foto::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 120%,rgba(255,255,255,.18) 0 1px,transparent 1px 7px)}
+.firma{font:italic 400 30px/1 var(--serif);color:#24324a;margin-top:14px}
+dl.campos{display:grid;gap:13px;align-content:start}
+.campos dt{overflow-wrap:anywhere;font:500 11px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+.campos dd{font:600 15.5px/1.3 var(--mono);letter-spacing:.03em;margin-top:3px}
+.disp{display:inline-flex;align-items:center;gap:8px}
+.disp::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--verde);box-shadow:0 0 0 3px rgba(44,106,72,.18)}
+.voz{font:400 clamp(30px,3.1vw,42px)/1.06 var(--serif);letter-spacing:-.01em;margin-top:28px;max-width:22ch;text-wrap:balance}
+h1.voz em,.voz em{font-style:italic;color:var(--bordo)}
+.mrz{margin-top:22px;font:500 min(15.5px,calc(100cqi / 34.5))/1.55 var(--mono);letter-spacing:.16em;color:#2d3646;overflow:hidden;white-space:nowrap}
+
+/* ---------- sellos ---------- */
+.sellos{position:relative;flex:1;min-height:360px;margin-top:18px}
+.sello{position:absolute;display:block;text-decoration:none;color:var(--c);text-align:center;transform:rotate(var(--r));
+  border:3px solid currentColor;border-radius:10px;padding:11px 18px;font:700 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;
+  mix-blend-mode:multiply;opacity:.9;filter:url(#tinta);transition:opacity .25s,transform .35s var(--ease)}
+.sello b{display:block;font:800 clamp(20px,2vw,26px)/1.02 var(--sello);font-stretch:112%;letter-spacing:.02em;margin:3px 0}
+.sello:hover{opacity:1;transform:rotate(var(--r)) scale(1.03)}
+.sello.redondo{border-radius:50%;width:180px;height:180px;display:grid;place-content:center;padding:0;border-width:3px;outline:1.5px solid currentColor;outline-offset:-10px}
+.sello.punteado{border-style:dashed}
+.sello.sellando{animation:sellar .55s var(--ease) both}
+@keyframes sellar{0%{opacity:0;transform:rotate(var(--r)) scale(1.35);filter:url(#tinta) blur(3px)}60%{opacity:1}100%{opacity:.9;transform:rotate(var(--r)) scale(1);filter:url(#tinta) blur(0)}}
+@media (prefers-reduced-motion:reduce){.sello.sellando{animation:none}.sello{transition:none}}
+
+.acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.acciones.movil{display:none}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px/1 var(--sans);padding:14px 20px;border-radius:6px;text-decoration:none;cursor:pointer;border:1.5px solid var(--tapa);transition:background .2s,color .2s,transform .2s var(--ease)}
+.btn svg{width:16px;height:16px;flex:none}
+.btn.prim{background:var(--tapa);color:var(--papel)}
+.btn.prim:hover{background:var(--azul);border-color:var(--azul)}
+.btn.sec{background:transparent;color:var(--tapa)}
+.btn.sec:hover{background:rgba(20,33,58,.06)}
+.btn:active{transform:translateY(1px)}
+
+/* ---------- visas (proyectos) ---------- */
+.visa h2{font:400 clamp(40px,4.6vw,64px)/.98 var(--serif);letter-spacing:-.015em;margin-top:22px;text-wrap:balance}
+.visa .bajada{font-size:17px;line-height:1.55;color:#323b4b;margin-top:14px;max-width:58ch}
+.visa ul.hace{list-style:none;margin-top:20px;display:grid;gap:9px;max-width:58ch}
+.visa ul.hace li{display:grid;grid-template-columns:18px 1fr;gap:10px;font-size:15.5px;line-height:1.45}
+.visa ul.hace svg{width:16px;height:16px;margin-top:3px;color:var(--c,var(--azul))}
+.ficha{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--papel-linea);border:1px solid var(--papel-linea);margin-top:24px}
+.ficha div{background:var(--papel);padding:10px 12px}
+.ficha dt{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+.ficha dd{font:600 14px/1.3 var(--mono);margin-top:4px}
+.sello.fijo{position:relative;display:inline-block;align-self:flex-start}
+.marco{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.captura{border-radius:6px;overflow:hidden;border:1px solid var(--papel-linea);background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.04),0 22px 40px -22px rgba(20,33,58,.5)}
+.captura img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.pie-foto{font:500 11px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--suave);display:flex;justify-content:space-between;gap:12px}
+.telefonos{display:flex;gap:18px;justify-content:center;align-items:flex-start}
+.tel{width:min(46%,230px);border-radius:28px;padding:7px;background:#0f1522;box-shadow:0 22px 40px -20px rgba(20,33,58,.6)}
+.tel img{border-radius:22px;width:100%;height:auto}
+.tel:nth-child(2){margin-top:44px}
+.enlaces{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.doble{display:grid;grid-template-rows:auto auto;align-content:start;gap:22px;flex:1}
+
+/* ---------- servicios y observaciones ---------- */
+.tabla-visas{width:100%;border-collapse:collapse;margin-top:22px}
+.tabla-visas th{text-align:left;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--suave);padding:0 0 10px;border-bottom:1.5px solid var(--tinta)}
+.tabla-visas td{vertical-align:top;padding:16px 0;border-bottom:1px solid var(--papel-linea)}
+.tabla-visas td:first-child{width:42%;padding-right:18px}
+.tabla-visas td b{display:block;font:400 25px/1.1 var(--serif)}
+.tabla-visas td span{display:block;font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-top:6px}
+.tabla-visas td p{font-size:15px;line-height:1.5;color:#323b4b}
+.obs{font:400 clamp(24px,2.3vw,30px)/1.22 var(--serif);margin-top:22px;max-width:30ch}
+.obs em{font-style:italic;color:var(--bordo)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips li{list-style:none;font:600 12.5px var(--mono);letter-spacing:.06em;padding:7px 11px;border:1.5px solid var(--tinta);border-radius:4px}
+.chips li.aprendiendo{border-style:dashed;color:var(--ocre);border-color:var(--ocre)}
+.texto{font-size:16px;line-height:1.6;color:#323b4b;margin-top:16px;max-width:60ch}
+
+/* ---------- solicitud (contacto) ---------- */
+.solicitud{list-style:none;margin-top:22px;border-top:1.5px solid var(--tinta)}
+.solicitud li{display:grid;grid-template-columns:130px 1fr auto;gap:14px;align-items:center;padding:15px 0;border-bottom:1px solid var(--papel-linea)}
+.solicitud .lbl{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+.solicitud a.val{font:600 16px var(--mono);text-decoration:none;word-break:break-all}
+.solicitud a.val:hover{text-decoration:underline}
+.copiar{font:600 12px var(--mono);letter-spacing:.08em;background:none;border:1.5px solid var(--tinta);border-radius:4px;padding:7px 10px;cursor:pointer;color:var(--tinta)}
+.copiar:hover{background:rgba(20,33,58,.06)}
+.copiar[data-ok]{border-color:var(--verde);color:var(--verde)}
+.ir{width:18px;height:18px;color:var(--suave)}
+
+/* ---------- contratapa ---------- */
+.tapa{max-width:620px;margin:20px auto 0;border-radius:12px;background:var(--tapa-2);border:1px solid var(--tapa-linea);color:var(--oro);text-align:center;padding:56px 32px 46px;box-shadow:0 40px 80px -30px rgba(0,0,0,.65)}
+.tapa svg{width:74px;height:74px;margin:0 auto}
+.tapa p{font:600 12px var(--mono);letter-spacing:.3em;text-transform:uppercase;margin-top:22px}
+.tapa strong{display:block;font:400 40px/1.05 var(--serif);letter-spacing:.01em;margin-top:10px;color:#e3c98f}
+.tapa small{display:block;font:500 12px var(--mono);letter-spacing:.14em;color:var(--tapa-texto);margin-top:22px}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .barra nav{display:none}
+  .pliego{grid-template-columns:minmax(0,1fr)}
+  .pliego::after{display:none}
+  .papel{min-height:0}
+  .papel.izq{box-shadow:inset 0 -26px 30px -30px rgba(20,33,58,.45)}
+  .papel.der{box-shadow:inset 0 26px 30px -30px rgba(20,33,58,.45);border-top:1px dashed rgba(20,33,58,.2)}
+  .sellos{min-height:420px}
+  .acciones.movil{display:flex}
+  .acciones.escritorio{display:none}
+}
+@media (max-width:560px){
+  .datos{grid-template-columns:104px minmax(0,1fr)}
+  .enc .ancho{display:none}
+  .firma{font-size:24px}
+  .campos dd{font-size:13.5px}
+  .sellos{min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 12px;align-items:center;justify-items:center}
+  .sello{position:relative;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;translate:none!important;padding:9px 10px}
+  .sello b{font-size:18px}
+  .sello.redondo{width:136px;height:136px}
+  .ficha{grid-template-columns:1fr 1fr}
+  .solicitud li{grid-template-columns:1fr auto}
+  .solicitud .lbl{grid-column:1/-1}
+  .tel{border-radius:22px}.tel img{border-radius:17px}
+  .tel:nth-child(2){margin-top:28px}
+  .btn{flex:1 1 auto;justify-content:center}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="tinta"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="2.2"/></filter>
+  <symbol id="i-flecha" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-afuera" viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 16 16"><path d="m3 8.5 3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="barra">
+  <a class="marca" href="#inicio">Lucas Palacios<span>.</span></a>
+  <nav aria-label="Secciones">
+    <ul>
+      <li><a href="#visas" data-en="Projects">Proyectos</a></li>
+      <li><a href="#servicios" data-en="Services">Servicios</a></li>
+      <li><a href="#sobre-mi" data-en="About">Sobre mí</a></li>
+      <li><a href="#contacto" data-en="Contact">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="idioma" role="group" aria-label="Idioma / Language">
+    <button type="button" data-lang="es" aria-pressed="true">ES</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main>
+  <!-- Pliego 1: página de datos + visas -->
+  <section class="pliego" id="inicio" aria-label="Presentación">
+    <div class="papel izq">
+      <div class="enc"><span><b class="ancho">Portfolio · </b><span data-en="Project passport">Pasaporte de proyectos</span></span><span>1</span></div>
+      <div class="datos">
+        <div>
+          <!-- Reemplazar por tu foto: <img src="img/foto.jpg" alt="Lucas Palacios"> -->
+          <div class="foto" role="img" aria-label="Lugar para la foto de Lucas" data-en-label="Placeholder for Lucas's photo"><span data-en="Photo">Foto</span></div>
+          <div class="firma" aria-hidden="true">Lucas Palacios</div>
+        </div>
+        <dl class="campos">
+          <div><dt>Apellido / Surname</dt><dd>PALACIOS SEGOVIA</dd></div>
+          <div><dt>Nombres / Given names</dt><dd>LUCAS GABRIEL</dd></div>
+          <div><dt>Profesión / Occupation</dt><dd data-en="PROGRAMMING TECHNICIAN">TÉCNICO EN PROGRAMACIÓN</dd></div>
+          <div><dt>Base / Based in</dt><dd data-en="ARGENTINA · REMOTE">ARGENTINA · REMOTO</dd></div>
+          <div><dt>Disponibilidad / Availability</dt><dd><span class="disp" data-en="FREELANCE">FREELANCE</span></dd></div>
+          <div><dt>Idiomas / Languages</dt><dd>ESPAÑOL · ENGLISH</dd></div>
+        </dl>
+      </div>
+      <h1 class="voz" data-en="Hi, I'm Lucas. I build websites, online ordering systems and apps <em>that real businesses use.</em>">Hola, soy Lucas. Hago páginas, sistemas de pedidos y apps <em>que usan negocios de verdad.</em></h1>
+      <div class="acciones movil"><a class="btn prim" href="#contacto"><span data-en="Apply for a visa: contact">Solicitar visa: contacto</span><svg aria-hidden="true"><use href="#i-flecha"/></svg></a><a class="btn sec" href="#visas" data-en="See projects">Ver proyectos</a></div>
+      <div class="mrz" aria-hidden="true">P&lt;ARGPALACIOS&lt;SEGOVIA&lt;&lt;LUCAS&lt;GABRIEL&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>JAVA&lt;GO&lt;JS&lt;HTML&lt;CSS&lt;PYTHON&lt;&lt;&lt;FREELANCE&lt;&lt;&lt;&lt;&lt;&lt;</div>
+    </div>
+
+    <div class="papel der" id="visas">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>2</span></div>
+      <div class="sellos">
+        <a class="sello" href="#smbrut" style="--c:var(--azul);--r:-6deg;left:0;top:3%"><span data-en="Entry · Real client">Entrada · Cliente real</span><b>SMBRUT</b><span>02 OCT 2026 · Santa Teresita</span></a>
+        <a class="sello redondo" href="#atajito" style="--c:var(--bordo);--r:7deg;right:3%;top:0"><span data-en="Own product">Producto propio</span><b>ATAJITO</b><span>21 OCT 2026</span></a>
+        <a class="sello" href="#aldana" style="--c:var(--verde);--r:3deg;left:4%;top:50%"><span data-en="Entry · Client">Entrada · Cliente</span><b>ALDANA CM</b><span>03 OCT 2026</span></a>
+        <a class="sello punteado" href="#travel-planner" style="--c:var(--ocre);--r:-4deg;right:0;top:72%"><span data-en="Visa in progress">Visa en trámite</span><b>TRAVEL PLANNER</b><span data-en="In development">En desarrollo</span></a>
+      </div>
+      <div class="acciones escritorio">
+        <a class="btn prim" href="#contacto"><span data-en="Apply for a visa: contact">Solicitar visa: contacto</span><svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        <a class="btn sec" href="#smbrut" data-en="See projects">Ver proyectos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pliego 2: Smbrut -->
+  <section class="pliego" id="smbrut" aria-labelledby="t-smbrut">
+    <div class="papel izq visa" style="--c:var(--azul)">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>3</span></div>
+      <span class="sello fijo" style="--c:var(--azul);--r:-4deg;margin-top:22px"><span data-en="Entry · Santa Teresita">Entrada · Santa Teresita</span><b>SMBRUT</b><span>02 OCT 2026</span></span>
+      <h2 id="t-smbrut" data-en="Online ordering for a burger shop">Pedidos online para una hamburguesería</h2>
+      <p class="bajada" data-en="A real burger shop in Santa Teresita. Customers build their burger, order from their phone and collect stars for prizes.">Una hamburguesería real de Santa Teresita. El cliente arma su hamburguesa, pide desde el celular y junta estrellas para canjear premios.</p>
+      <ul class="hace">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-en="Orders arrive at the shop's WhatsApp, with the customer's ID, address and payment method.">El pedido llega al WhatsApp del local, con el ID del cliente, la dirección y cómo paga.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-en="Customer accounts with a member ID and stars to redeem.">Cuentas de cliente con ID de socio y estrellas para canjear.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-en="Admin panel: live orders, ticket printing, prices, promos and coupons.">Panel para el dueño: pedidos en vivo, tickets, precios, promos y cupones.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-en="Totals are calculated by the database, not by the customer's phone.">El total lo calcula la base de datos, no el celular del cliente.</span></li>
+      </ul>
+      <dl class="ficha">
+        <div><dt data-en="Stack">Tecnología</dt><dd>JavaScript · Supabase</dd></div>
+        <div><dt>Commits</dt><dd>27</dd></div>
+        <div><dt data-en="Status">Estado</dt><dd data-en="Live">En uso</dd></div>
+      </dl>
+      <div class="enlaces">
+        <a class="btn prim" href="https://smbrut.pages.dev/" target="_blank" rel="noopener"><span data-en="Visit the site">Ver el sitio</span><svg aria-hidden="true"><use href="#i-afuera"/></svg></a>
+      </div>
+    </div>
+    <div class="papel der">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>4</span></div>
+      <figure class="marco">
+        <div class="captura"><img src="img/smbrut.png" width="1440" height="900" loading="lazy" alt="Página de inicio de Smbrut: logo, 'Hamburguesas brutas, todas con papas' y botón Pedir delivery" data-en-alt="Smbrut home page: logo, 'Brutal burgers, all with fries' and an order delivery button"></div>
+        <figcaption class="pie-foto"><span data-en="Home · desktop">Inicio · escritorio</span><span>Santa Teresita, AR</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Pliego 3: atajito + Aldana -->
+  <section class="pliego" id="atajito" aria-label="atajito y Aldana Escudero">
+    <div class="papel izq visa" style="--c:var(--bordo)">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>5</span></div>
+      <div class="doble">
+        <div>
+          <span class="sello fijo redondo" style="--c:var(--bordo);--r:6deg;margin-top:18px;width:150px;height:150px"><span data-en="Own product">Producto propio</span><b>ATAJITO</b><span>21 OCT 2026</span></span>
+          <h2 data-en="atajito: quick tools, no detours">atajito: herramientas sin vueltas</h2>
+          <p class="bajada" data-en="QR codes, converting, compressing and resizing images, images to PDF and background removal. Everything runs in the browser: files never leave your device.">Códigos QR, convertir, comprimir y redimensionar imágenes, pasar imágenes a PDF y quitar fondos. Todo corre en el navegador: los archivos no salen de tu dispositivo.</p>
+          <dl class="ficha">
+            <div><dt data-en="Tools">Herramientas</dt><dd>6</dd></div>
+            <div><dt>Commits</dt><dd>21</dd></div>
+            <div><dt data-en="Domain">Dominio</dt><dd data-en="Own">Propio</dd></div>
+          </dl>
+          <div class="enlaces"><a class="btn prim" href="https://atajito.com.ar" target="_blank" rel="noopener"><span>atajito.com.ar</span><svg aria-hidden="true"><use href="#i-afuera"/></svg></a></div>
+        </div>
+        <figure class="captura"><img src="img/atajito.png" width="1440" height="900" loading="lazy" alt="Página de inicio de atajito con la lista de herramientas" data-en-alt="atajito home page with the list of tools"></figure>
+      </div>
+    </div>
+    <div class="papel der visa" id="aldana" style="--c:var(--verde)">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>6</span></div>
+      <div class="doble">
+        <figure class="captura"><img src="img/aldana.png" width="1440" height="900" loading="lazy" alt="Sitio de Aldana Escudero, community manager: 'Contenido que conecta marcas con personas'" data-en-alt="Aldana Escudero's community manager site: 'Content that connects brands with people'"></figure>
+        <div>
+          <span class="sello fijo" style="--c:var(--verde);--r:-3deg;margin-top:4px"><span data-en="Entry · Client">Entrada · Cliente</span><b>ALDANA CM</b><span>03 OCT 2026</span></span>
+          <h2 data-en="A site for a community manager">Un sitio para una community manager</h2>
+          <p class="bajada" data-en="Aldana Escudero's professional site: her services, her portfolio of brands and a direct way to contact her.">El sitio profesional de Aldana Escudero: sus servicios, su portfolio de marcas y una forma directa de contactarla.</p>
+          <dl class="ficha">
+            <div><dt data-en="Stack">Tecnología</dt><dd>HTML · CSS · JS</dd></div>
+            <div><dt>Commits</dt><dd>6</dd></div>
+            <div><dt data-en="Status">Estado</dt><dd data-en="Live">En uso</dd></div>
+          </dl>
+          <div class="enlaces"><a class="btn prim" href="https://pela3.github.io/soyaldicm/" target="_blank" rel="noopener"><span data-en="Visit the site">Ver el sitio</span><svg aria-hidden="true"><use href="#i-afuera"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pliego 4: Travel Planner -->
+  <section class="pliego" id="travel-planner" aria-labelledby="t-tp">
+    <div class="papel izq">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>7</span></div>
+      <div class="marco">
+        <div class="telefonos">
+          <div class="tel"><img src="img/travel-1.png" width="1080" height="1920" loading="lazy" alt="Travel Planner: pantalla de inicio con destinos destacados" data-en-alt="Travel Planner: home screen with featured destinations"></div>
+          <div class="tel"><img src="img/travel-2.png" width="1080" height="1920" loading="lazy" alt="Travel Planner: otra pantalla de la app" data-en-alt="Travel Planner: another screen of the app"></div>
+        </div>
+        <p class="pie-foto"><span data-en="Android app · screenshots">App Android · capturas</span><span data-en="Not public yet">Aún no publicada</span></p>
+      </div>
+    </div>
+    <div class="papel der visa" style="--c:var(--ocre)">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>8</span></div>
+      <span class="sello fijo punteado" style="--c:var(--ocre);--r:3deg;margin-top:22px"><span data-en="In development">En desarrollo</span><b>TRAVEL PLANNER</b><span data-en="Since 30 SEP 2026">Desde 30 SEP 2026</span></span>
+      <h2 id="t-tp" data-en="Plan a trip with AI">Armá un viaje con IA</h2>
+      <p class="bajada" data-en="An app that estimates the budget, organizes the itinerary day by day and checks weather, transfers and recommended attractions.">Una app que estima el presupuesto, organiza el itinerario por día y consulta clima, traslados y atracciones recomendadas.</p>
+      <ul class="hace">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-en="My own backend in Go, deployed with Docker.">Backend propio en Go, publicado con Docker.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-en="Accounts with mandatory email verification.">Cuentas con verificación de email obligatoria.</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-en="Built with pull requests and automatic checks (CI).">Hecho con pull requests y controles automáticos (CI).</span></li>
+      </ul>
+      <dl class="ficha">
+        <div><dt data-en="Backend">Backend</dt><dd>Go · Docker</dd></div>
+        <div><dt>Commits</dt><dd>42</dd></div>
+        <div><dt>Pull requests</dt><dd>16</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Pliego 5: servicios + sobre mí -->
+  <section class="pliego" id="servicios" aria-label="Servicios y sobre mí">
+    <div class="papel izq">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>9</span></div>
+      <h2 class="voz" style="font-size:clamp(34px,3.6vw,50px);margin-top:22px" data-en="What I can build for you">Lo que puedo hacer por vos</h2>
+      <table class="tabla-visas">
+        <thead><tr><th data-en="Visa">Visa</th><th data-en="Includes">Incluye</th></tr></thead>
+        <tbody>
+          <tr style="--c:var(--verde)"><td><b data-en="Website">Página web</b><span data-en="Businesses and professionals">Negocios y profesionales</span></td><td><p data-en="A clear site that works on phones, with your services, your work and a way to contact you. Like Aldana's.">Un sitio claro que anda bien en el celular, con tus servicios, tus trabajos y una forma de contactarte. Como el de Aldana.</p></td></tr>
+          <tr style="--c:var(--azul)"><td><b data-en="Online ordering">Pedidos online</b><span data-en="Food places and shops">Gastronomía y comercios</span></td><td><p data-en="Menu, orders straight to your WhatsApp, customer accounts and a panel to manage everything. Like Smbrut.">Carta, pedidos directo a tu WhatsApp, cuentas de clientes y un panel para manejar todo. Como Smbrut.</p></td></tr>
+          <tr style="--c:var(--bordo)"><td><b data-en="Custom tools">Herramientas a medida</b><span data-en="Tools and apps">Herramientas y apps</span></td><td><p data-en="Something specific your business needs and nobody sells ready-made. Like atajito.">Algo puntual que tu negocio necesita y nadie vende hecho. Como atajito.</p></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="papel der" id="sobre-mi">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>10</span></div>
+      <p class="obs" data-en="I'm a programming technician from Argentina. I like building things people use every day, <em>and seeing them work.</em>">Soy técnico en programación, de Argentina. Me gusta hacer cosas que la gente usa todos los días, <em>y verlas funcionar.</em></p>
+      <p class="texto" data-en="Right now I take freelance projects and work remotely. Further on I'd like to join a development team. I speak Spanish and English.">Hoy tomo proyectos freelance y trabajo en remoto. Más adelante quiero sumarme a un equipo de desarrollo. Hablo español e inglés.</p>
+      <ul class="chips" aria-label="Tecnologías">
+        <li>Java</li><li>Go</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li class="aprendiendo" data-en="Python · learning">Python · aprendiendo</li>
+      </ul>
+      <div class="folio"><span>GITHUB · PELA3</span><span data-en="96 COMMITS IN 4 PROJECTS">96 COMMITS EN 4 PROYECTOS</span></div>
+    </div>
+  </section>
+
+  <!-- Pliego 6: contacto -->
+  <section class="pliego" id="contacto" aria-labelledby="t-contacto">
+    <div class="papel izq">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>11</span></div>
+      <h2 id="t-contacto" class="voz" style="font-size:clamp(38px,4.2vw,58px);margin-top:22px" data-en="Got a project? <em>Let's talk.</em>">¿Tenés un proyecto? <em>Hablemos.</em></h2>
+      <p class="texto" data-en="Tell me what your business does and what you need. I'll reply with an idea of how I'd do it.">Contame a qué se dedica tu negocio y qué necesitás. Te respondo con una idea de cómo lo haría.</p>
+      <ul class="solicitud">
+        <!-- Reemplazar el email de ejemplo por el tuyo (en el href y en el texto) -->
+        <li><span class="lbl">Email</span><a class="val" href="mailto:tu-email@ejemplo.com" id="email">tu-email@ejemplo.com</a><button type="button" class="copiar" data-copy="tu-email@ejemplo.com" data-en="Copy">Copiar</button></li>
+        <!-- Reemplazar # por el link de tu perfil de LinkedIn -->
+        <li><span class="lbl">LinkedIn</span><a class="val" href="#" target="_blank" rel="noopener" data-en="Your LinkedIn profile">Tu perfil de LinkedIn</a><svg class="ir" aria-hidden="true"><use href="#i-afuera"/></svg></li>
+        <!-- Reemplazar # por el link de tu Instagram -->
+        <li><span class="lbl">Instagram</span><a class="val" href="#" target="_blank" rel="noopener" data-en="Your Instagram">Tu Instagram</a><svg class="ir" aria-hidden="true"><use href="#i-afuera"/></svg></li>
+        <li><span class="lbl">GitHub</span><a class="val" href="https://github.com/Pela3" target="_blank" rel="noopener">github.com/Pela3</a><svg class="ir" aria-hidden="true"><use href="#i-afuera"/></svg></li>
+      </ul>
+    </div>
+    <div class="papel der">
+      <div class="enc"><span data-en="Project passport">Pasaporte de proyectos</span><span>12</span></div>
+      <div class="sellos" style="min-height:320px">
+        <a class="sello punteado" href="mailto:tu-email@ejemplo.com" style="--c:var(--azul);--r:-5deg;left:50%;top:50%;translate:-50% -50%"><span data-en="Entry · Your business">Entrada · Tu negocio</span><b data-en="YOUR PROJECT">TU PROYECTO</b><span data-en="Date to be set">Fecha a definir</span></a>
+      </div>
+      <div class="folio"><span data-en="ARGENTINA · REMOTE · GMT-3">ARGENTINA · REMOTO · GMT-3</span><span data-en="FREELANCE AVAILABLE">DISPONIBLE PARA FREELANCE</span></div>
+    </div>
+  </section>
+
+  <footer class="tapa">
+    <svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="40" cy="40" r="29" fill="none" stroke="currentColor" stroke-width="1"/><text x="40" y="49" text-anchor="middle" font-family="Instrument Serif, serif" font-size="27" fill="currentColor">LP</text></svg>
+    <p data-en="Project passport">Pasaporte de proyectos</p>
+    <strong>Lucas Gabriel Palacios Segovia</strong>
+    <small data-en="Programming technician · Argentina">Técnico en programación · Argentina</small>
+  </footer>
+</main>
+
+<script>
+(function(){
+  /* Idioma: ES por defecto, EN guardado como preferencia del visitante */
+  var nodos=[].slice.call(document.querySelectorAll('[data-en]'));
+  nodos.forEach(function(n){n.setAttribute('data-es',n.innerHTML)});
+  var alts=[].slice.call(document.querySelectorAll('[data-en-alt]'));
+  alts.forEach(function(n){n.setAttribute('data-es-alt',n.getAttribute('alt'))});
+  var labels=[].slice.call(document.querySelectorAll('[data-en-label]'));
+  labels.forEach(function(n){n.setAttribute('data-es-label',n.getAttribute('aria-label'))});
+  var botones=[].slice.call(document.querySelectorAll('.idioma button'));
+  function poner(lang){
+    document.documentElement.lang=lang;
+    nodos.forEach(function(n){n.innerHTML=n.getAttribute('data-'+lang)});
+    alts.forEach(function(n){n.setAttribute('alt',n.getAttribute('data-'+lang+'-alt'))});
+    labels.forEach(function(n){n.setAttribute('aria-label',n.getAttribute('data-'+lang+'-label'))});
+    botones.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===lang))});
+    document.title=lang==='en'?'Lucas Palacios · Programming technician':'Lucas Palacios · Técnico en programación';
+    try{localStorage.setItem('idioma',lang)}catch(e){}
+  }
+  botones.forEach(function(b){b.addEventListener('click',function(){poner(b.dataset.lang)})});
+  var guardado=null;try{guardado=localStorage.getItem('idioma')}catch(e){}
+  if(guardado==='en')poner('en');
+
+  /* Copiar email */
+  document.querySelectorAll('.copiar').forEach(function(b){
+    b.addEventListener('click',function(){
+      var en=document.documentElement.lang==='en';
+      var ok=function(){b.setAttribute('data-ok','');b.textContent=en?'Copied':'Copiado';setTimeout(function(){b.removeAttribute('data-ok');b.textContent=en?'Copy':'Copiar'},1800)};
+      if(navigator.clipboard){navigator.clipboard.writeText(b.dataset.copy).then(ok,function(){location.href='mailto:'+b.dataset.copy})}
+      else location.href='mailto:'+b.dataset.copy;
+    });
+  });
+
+  /* Sellos: se estampan una vez al entrar en pantalla */
+  var quieto=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!quieto&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){var s=e.target;setTimeout(function(){s.classList.add('sellando')},+(s.dataset.d||0));io.unobserve(s)}
+    })},{threshold:.6});
+    document.querySelectorAll('.sello').forEach(function(s,i){s.dataset.d=String((i%4)*120);io.observe(s)});
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T00:00:00Z",
+  "title": "Design System: Lucas Palacios · Pasaporte de proyectos",
+  "extensions": {
+    "colorMeta": {
+      "tapa": {
+        "role": "primary",
+        "displayName": "Passport Cover Navy",
+        "canonical": "oklch(25.0% 0.051 262)",
+        "tonalRamp": [
+          "#060b16",
+          "#1b2537",
+          "#34425c",
+          "#52617f",
+          "#7283a2",
+          "#95a6c4",
+          "#bccae2",
+          "#e5efff"
+        ]
+      },
+      "tapa-2": {
+        "role": "primary",
+        "displayName": "Cover Board",
+        "canonical": "oklch(29.6% 0.061 263)",
+        "tonalRamp": [
+          "#050b18",
+          "#19253b",
+          "#314261",
+          "#4f6184",
+          "#6f83a7",
+          "#92a6ca",
+          "#bacae7",
+          "#e4efff"
+        ]
+      },
+      "tapa-linea": {
+        "role": "primary",
+        "displayName": "Cover Seam",
+        "canonical": "oklch(35.8% 0.063 263)",
+        "tonalRamp": [
+          "#050b18",
+          "#19253c",
+          "#314262",
+          "#4e6186",
+          "#6f82a9",
+          "#91a5cc",
+          "#bacae8",
+          "#e4efff"
+        ]
+      },
+      "tapa-texto": {
+        "role": "primary",
+        "displayName": "Cover Print",
+        "canonical": "oklch(85.9% 0.023 263)",
+        "tonalRamp": [
+          "#090b10",
+          "#21252d",
+          "#3c424e",
+          "#5b616e",
+          "#7b8390",
+          "#9ea5b3",
+          "#c4c9d4",
+          "#eaeff6"
+        ]
+      },
+      "oro": {
+        "role": "primary",
+        "displayName": "Foil Gold",
+        "canonical": "oklch(73.7% 0.101 83)",
+        "tonalRamp": [
+          "#150800",
+          "#362000",
+          "#5b3b00",
+          "#7d5b02",
+          "#a07c33",
+          "#c39f5b",
+          "#e1c592",
+          "#ffecc9"
+        ]
+      },
+      "azul": {
+        "role": "secondary",
+        "displayName": "Entry Blue",
+        "canonical": "oklch(42.4% 0.105 254)",
+        "tonalRamp": [
+          "#000b20",
+          "#042549",
+          "#144276",
+          "#33639b",
+          "#5485c0",
+          "#78a8e3",
+          "#a7ccfb",
+          "#d7f1ff"
+        ]
+      },
+      "bordo": {
+        "role": "secondary",
+        "displayName": "Oxblood",
+        "canonical": "oklch(43.7% 0.129 15)",
+        "tonalRamp": [
+          "#1f0004",
+          "#480816",
+          "#751b2c",
+          "#9c3c49",
+          "#c35e69",
+          "#e7838c",
+          "#ffb0b5",
+          "#ffdee1"
+        ]
+      },
+      "verde": {
+        "role": "secondary",
+        "displayName": "Visa Green",
+        "canonical": "oklch(47.4% 0.085 157)",
+        "tonalRamp": [
+          "#001005",
+          "#012e18",
+          "#104f30",
+          "#32704d",
+          "#54926e",
+          "#79b590",
+          "#a9d6b9",
+          "#d8f8e3"
+        ]
+      },
+      "ocre": {
+        "role": "secondary",
+        "displayName": "Pending Ochre",
+        "canonical": "oklch(45.9% 0.092 77)",
+        "tonalRamp": [
+          "#150800",
+          "#371f00",
+          "#5b3a00",
+          "#7e5a19",
+          "#a17b3e",
+          "#c49e64",
+          "#e2c498",
+          "#ffebcd"
+        ]
+      },
+      "papel": {
+        "role": "neutral",
+        "displayName": "Security Paper",
+        "canonical": "oklch(95.2% 0.015 90)",
+        "tonalRamp": [
+          "#0c0b08",
+          "#27251f",
+          "#454239",
+          "#646158",
+          "#868278",
+          "#a8a59b",
+          "#ccc9c1",
+          "#f0eee9"
+        ]
+      },
+      "papel-2": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "canonical": "oklch(91.6% 0.022 90)",
+        "tonalRamp": [
+          "#0d0b06",
+          "#28251c",
+          "#464235",
+          "#666153",
+          "#878273",
+          "#aaa596",
+          "#cdc9bd",
+          "#f1eee6"
+        ]
+      },
+      "papel-linea": {
+        "role": "neutral",
+        "displayName": "Paper Rule",
+        "canonical": "oklch(85.9% 0.028 89)",
+        "tonalRamp": [
+          "#0e0b05",
+          "#292519",
+          "#484131",
+          "#68614f",
+          "#89826f",
+          "#aca592",
+          "#cec9ba",
+          "#f2eee4"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Printing Ink",
+        "canonical": "oklch(26.0% 0.031 263)",
+        "tonalRamp": [
+          "#080b12",
+          "#1f2530",
+          "#3a4252",
+          "#586273",
+          "#798395",
+          "#9ba5b8",
+          "#c1c9d8",
+          "#e9eff9"
+        ]
+      },
+      "tinta-texto": {
+        "role": "neutral",
+        "displayName": "Body Ink",
+        "canonical": "oklch(35.1% 0.031 262)",
+        "tonalRamp": [
+          "#080b12",
+          "#1f2530",
+          "#394252",
+          "#586273",
+          "#788395",
+          "#9ba6b8",
+          "#c1cad8",
+          "#e9eff9"
+        ]
+      },
+      "suave": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "oklch(47.3% 0.028 262)",
+        "tonalRamp": [
+          "#080b11",
+          "#20252f",
+          "#3a4251",
+          "#586272",
+          "#798394",
+          "#9ca6b7",
+          "#c2cad7",
+          "#e9eff8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Visa title on each project page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The one serif statement per page: data-page voice, section openers."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Service names in the visa table."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running paragraphs on paper, max 60ch."
+      },
+      "body-lead": {
+        "displayName": "Body Lead",
+        "purpose": "Visa lead paragraph, max 58ch."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Passport field values in mono caps; ficha and contact values."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Bilingual field labels, running heads, folios, captions, table heads."
+      },
+      "mrz": {
+        "displayName": "MRZ",
+        "purpose": "Two-line machine-readable zone at the data page foot, sized to fit 34.5 characters."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Project name inside a stamp border only."
+      },
+      "stamp-legend": {
+        "displayName": "Stamp Legend",
+        "purpose": "Entry type and date lines inside a stamp."
+      },
+      "signature": {
+        "displayName": "Signature",
+        "purpose": "Italic hand-signed name under the photo."
+      }
+    },
+    "shadows": [
+      {
+        "name": "spread-lift",
+        "value": "0 2px 0 rgba(0,0,0,.25), 0 40px 80px -30px rgba(0,0,0,.65)",
+        "purpose": "Every spread and the back cover lifting off the navy ground; the 2px edge is the page block's thickness."
+      },
+      {
+        "name": "gutter-curve-left",
+        "value": "inset -28px 0 36px -30px rgba(20,33,58,.45)",
+        "purpose": "Left page curving into the binding; mirrored on the right page, and moved to the top and bottom edges when pages stack."
+      },
+      {
+        "name": "laid-on-evidence",
+        "value": "0 1px 0 rgba(0,0,0,.04), 0 22px 40px -22px rgba(20,33,58,.5)",
+        "purpose": "Screenshot frames laid on the paper."
+      },
+      {
+        "name": "laid-on-phone",
+        "value": "0 22px 40px -20px rgba(20,33,58,.6)",
+        "purpose": "Phone captures laid on the paper."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "The one easing: stamp press, stamp hover, button press."
+      },
+      {
+        "name": "stamp-press",
+        "value": "sellar 0.55s cubic-bezier(.16,1,.3,1) both: scale(1.35), opacity 0, blur(3px) to scale(1), opacity .9",
+        "purpose": "Each stamp presses into the page once when 60% in view and never replays. Not run under prefers-reduced-motion."
+      },
+      {
+        "name": "stamp-stagger",
+        "value": "120ms",
+        "purpose": "Delay step between stamps within a group of four."
+      },
+      {
+        "name": "stamp-hover",
+        "value": "opacity .25s, transform .35s; scale(1.03), opacity 1",
+        "purpose": "A stamp darkens and lifts slightly on hover; transition removed under reduced motion."
+      },
+      {
+        "name": "state",
+        "value": "0.2s",
+        "purpose": "Colour and background transitions on buttons, links and the language toggle."
+      },
+      {
+        "name": "ink-filter",
+        "value": "feTurbulence fractalNoise baseFrequency .9, 2 octaves; feDisplacementMap scale 2.2",
+        "purpose": "Rubber edge on stamp lettering and borders."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "980px"
+      },
+      {
+        "name": "phone",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action on a page: apply for a visa (contact) or visit a live site.",
+      "html": "<div class=\"ds-papel\"><a class=\"ds-btn ds-btn-prim\" href=\"#\">Solicitar visa: contacto <svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path d=\"M3 8h10M9 4l4 4-4 4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a></div>",
+      "css": ":host{--tapa:#14213a;--tapa-2:#1c2c4b;--tapa-linea:#2b3c5e;--tapa-texto:#c9d1e0;--oro:#c9a45c;--papel:#f3efe4;--papel-linea:#d8d0bc;--tinta:#1c2433;--suave:#535c6c;--azul:#1f4f86;--bordo:#8a2b3a;--verde:#2c6a48;--ocre:#74500a;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--sello:'Archivo','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-papel{background:var(--papel);padding:28px;color:var(--tinta)} .ds-btn{display:inline-flex;align-items:center;gap:10px;font:600 15px/1 var(--sans);padding:14px 20px;border-radius:6px;text-decoration:none;cursor:pointer;border:1.5px solid var(--tapa);transition:background .2s,color .2s,transform .2s var(--ease)} .ds-btn:active{transform:translateY(1px)} .ds-btn:focus-visible{outline:2px solid var(--bordo);outline-offset:3px} .ds-btn-prim{background:var(--tapa);color:var(--papel)} .ds-btn-prim:hover{background:var(--azul);border-color:var(--azul)}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A quieter companion action beside the primary, such as See projects.",
+      "html": "<div class=\"ds-papel\"><a class=\"ds-btn ds-btn-sec\" href=\"#\">Ver proyectos</a></div>",
+      "css": ":host{--tapa:#14213a;--tapa-2:#1c2c4b;--tapa-linea:#2b3c5e;--tapa-texto:#c9d1e0;--oro:#c9a45c;--papel:#f3efe4;--papel-linea:#d8d0bc;--tinta:#1c2433;--suave:#535c6c;--azul:#1f4f86;--bordo:#8a2b3a;--verde:#2c6a48;--ocre:#74500a;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--sello:'Archivo','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-papel{background:var(--papel);padding:28px;color:var(--tinta)} .ds-btn{display:inline-flex;align-items:center;gap:10px;font:600 15px/1 var(--sans);padding:14px 20px;border-radius:6px;text-decoration:none;cursor:pointer;border:1.5px solid var(--tapa);transition:background .2s,color .2s,transform .2s var(--ease)} .ds-btn:active{transform:translateY(1px)} .ds-btn:focus-visible{outline:2px solid var(--bordo);outline-offset:3px} .ds-btn-sec{background:transparent;color:var(--tapa)} .ds-btn-sec:hover{background:rgba(20,33,58,.06)}"
+    },
+    {
+      "name": "Visa Stamp",
+      "kind": "custom",
+      "refersTo": "stamp-rect",
+      "description": "Rectangular ink stamp naming a project; links to its visa page. Ink comes from --c.",
+      "html": "<div class=\"ds-papel\"><a class=\"ds-sello\" href=\"#\" style=\"--c:var(--azul);--r:-6deg\"><span>Entrada · Cliente real</span><b>SMBRUT</b><span>02 OCT 2026</span></a></div>",
+      "css": ":host{--tapa:#14213a;--tapa-2:#1c2c4b;--tapa-linea:#2b3c5e;--tapa-texto:#c9d1e0;--oro:#c9a45c;--papel:#f3efe4;--papel-linea:#d8d0bc;--tinta:#1c2433;--suave:#535c6c;--azul:#1f4f86;--bordo:#8a2b3a;--verde:#2c6a48;--ocre:#74500a;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--sello:'Archivo','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-papel{background:var(--papel);padding:28px;color:var(--tinta)} .ds-sello{display:inline-block;color:var(--c);text-align:center;transform:rotate(var(--r));border:3px solid currentColor;border-radius:10px;padding:11px 18px;font:700 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;mix-blend-mode:multiply;opacity:.9;text-decoration:none;transition:opacity .25s,transform .35s var(--ease)} .ds-sello b{display:block;font:800 24px/1.02 var(--sello);font-stretch:112%;letter-spacing:.02em;margin:3px 0} .ds-sello:hover{opacity:1;transform:rotate(var(--r)) scale(1.03)} .ds-sello:focus-visible{outline:2px solid var(--bordo);outline-offset:3px} @media (prefers-reduced-motion:reduce){.ds-sello{transition:none}} "
+    },
+    {
+      "name": "Round Stamp",
+      "kind": "custom",
+      "refersTo": "stamp-round",
+      "description": "Circular stamp variant with an inner ring, used for an own product.",
+      "html": "<div class=\"ds-papel\"><a class=\"ds-sello ds-redondo\" href=\"#\" style=\"--c:var(--bordo);--r:7deg\"><span>Producto propio</span><b>ATAJITO</b><span>21 OCT 2026</span></a></div>",
+      "css": ":host{--tapa:#14213a;--tapa-2:#1c2c4b;--tapa-linea:#2b3c5e;--tapa-texto:#c9d1e0;--oro:#c9a45c;--papel:#f3efe4;--papel-linea:#d8d0bc;--tinta:#1c2433;--suave:#535c6c;--azul:#1f4f86;--bordo:#8a2b3a;--verde:#2c6a48;--ocre:#74500a;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--sello:'Archivo','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-papel{background:var(--papel);padding:28px;color:var(--tinta)} .ds-sello{display:inline-block;color:var(--c);text-align:center;transform:rotate(var(--r));border:3px solid currentColor;border-radius:10px;padding:11px 18px;font:700 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;mix-blend-mode:multiply;opacity:.9;text-decoration:none;transition:opacity .25s,transform .35s var(--ease)} .ds-sello b{display:block;font:800 24px/1.02 var(--sello);font-stretch:112%;letter-spacing:.02em;margin:3px 0} .ds-sello:hover{opacity:1;transform:rotate(var(--r)) scale(1.03)} .ds-sello:focus-visible{outline:2px solid var(--bordo);outline-offset:3px} @media (prefers-reduced-motion:reduce){.ds-sello{transition:none}} .ds-redondo{border-radius:50%;width:180px;height:180px;display:inline-grid;place-content:center;padding:0;outline:1.5px solid currentColor;outline-offset:-10px}"
+    },
+    {
+      "name": "Pending Stamp",
+      "kind": "custom",
+      "refersTo": "stamp-rect",
+      "description": "Dashed ochre stamp for work not yet issued: in development, or the open invitation.",
+      "html": "<div class=\"ds-papel\"><a class=\"ds-sello ds-punteado\" href=\"#\" style=\"--c:var(--ocre);--r:-4deg\"><span>Visa en trámite</span><b>TRAVEL PLANNER</b><span>En desarrollo</span></a></div>",
+      "css": ":host{--tapa:#14213a;--tapa-2:#1c2c4b;--tapa-linea:#2b3c5e;--tapa-texto:#c9d1e0;--oro:#c9a45c;--papel:#f3efe4;--papel-linea:#d8d0bc;--tinta:#1c2433;--suave:#535c6c;--azul:#1f4f86;--bordo:#8a2b3a;--verde:#2c6a48;--ocre:#74500a;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--sello:'Archivo','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-papel{background:var(--papel);padding:28px;color:var(--tinta)} .ds-sello{display:inline-block;color:var(--c);text-align:center;transform:rotate(var(--r));border:3px solid currentColor;border-radius:10px;padding:11px 18px;font:700 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;mix-blend-mode:multiply;opacity:.9;text-decoration:none;transition:opacity .25s,transform .35s var(--ease)} .ds-sello b{display:block;font:800 24px/1.02 var(--sello);font-stretch:112%;letter-spacing:.02em;margin:3px 0} .ds-sello:hover{opacity:1;transform:rotate(var(--r)) scale(1.03)} .ds-sello:focus-visible{outline:2px solid var(--bordo);outline-offset:3px} @media (prefers-reduced-motion:reduce){.ds-sello{transition:none}} .ds-punteado{border-style:dashed}"
+    },
+    {
+      "name": "Visa Ficha",
+      "kind": "card",
+      "refersTo": "ficha-cell",
+      "description": "Three-cell data box for a project: stack, commits, status.",
+      "html": "<div class=\"ds-papel\"><dl class=\"ds-ficha\"><div><dt>Tecnología</dt><dd>JavaScript · Supabase</dd></div><div><dt>Commits</dt><dd>27</dd></div><div><dt>Estado</dt><dd>En uso</dd></div></dl></div>",
+      "css": ":host{--tapa:#14213a;--tapa-2:#1c2c4b;--tapa-linea:#2b3c5e;--tapa-texto:#c9d1e0;--oro:#c9a45c;--papel:#f3efe4;--papel-linea:#d8d0bc;--tinta:#1c2433;--suave:#535c6c;--azul:#1f4f86;--bordo:#8a2b3a;--verde:#2c6a48;--ocre:#74500a;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--sello:'Archivo','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-papel{background:var(--papel);padding:28px;color:var(--tinta)} .ds-ficha{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--papel-linea);border:1px solid var(--papel-linea);margin:0} .ds-ficha div{background:var(--papel);padding:10px 12px} .ds-ficha dt{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--suave)} .ds-ficha dd{font:600 14px/1.3 var(--mono);margin:4px 0 0}"
+    },
+    {
+      "name": "Data Field",
+      "kind": "custom",
+      "refersTo": "page",
+      "description": "Bilingual passport field: mono caps label over a mono caps value.",
+      "html": "<div class=\"ds-papel\"><dl class=\"ds-campos\"><div><dt>Apellido / Surname</dt><dd>PALACIOS SEGOVIA</dd></div><div><dt>Disponibilidad / Availability</dt><dd><span class=\"ds-disp\">FREELANCE</span></dd></div></dl></div>",
+      "css": ":host{--tapa:#14213a;--tapa-2:#1c2c4b;--tapa-linea:#2b3c5e;--tapa-texto:#c9d1e0;--oro:#c9a45c;--papel:#f3efe4;--papel-linea:#d8d0bc;--tinta:#1c2433;--suave:#535c6c;--azul:#1f4f86;--bordo:#8a2b3a;--verde:#2c6a48;--ocre:#74500a;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--sello:'Archivo','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-papel{background:var(--papel);padding:28px;color:var(--tinta)} .ds-campos{display:grid;gap:13px;margin:0} .ds-campos dt{font:500 11px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--suave)} .ds-campos dd{font:600 15.5px/1.3 var(--mono);letter-spacing:.03em;margin:3px 0 0} .ds-disp{display:inline-flex;align-items:center;gap:8px} .ds-disp::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--verde);box-shadow:0 0 0 3px rgba(44,106,72,.18)}"
+    },
+    {
+      "name": "Skill Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Outlined mono chip for a skill; dashed ochre while still learning.",
+      "html": "<div class=\"ds-papel\"><ul class=\"ds-chips\"><li>Java</li><li>Go</li><li class=\"ds-aprendiendo\">Python · aprendiendo</li></ul></div>",
+      "css": ":host{--tapa:#14213a;--tapa-2:#1c2c4b;--tapa-linea:#2b3c5e;--tapa-texto:#c9d1e0;--oro:#c9a45c;--papel:#f3efe4;--papel-linea:#d8d0bc;--tinta:#1c2433;--suave:#535c6c;--azul:#1f4f86;--bordo:#8a2b3a;--verde:#2c6a48;--ocre:#74500a;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--sello:'Archivo','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-papel{background:var(--papel);padding:28px;color:var(--tinta)} .ds-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0} .ds-chips li{list-style:none;font:600 12.5px var(--mono);letter-spacing:.06em;padding:7px 11px;border:1.5px solid var(--tinta);border-radius:4px} .ds-chips li.ds-aprendiendo{border-style:dashed;color:var(--ocre);border-color:var(--ocre)}"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "top-bar",
+      "description": "Sticky cover-navy bar with name, section links and the ES/EN toggle.",
+      "html": "<header class=\"ds-barra\"><a class=\"ds-marca\" href=\"#\">Lucas Palacios<span>.</span></a><nav><a href=\"#\">Proyectos</a><a href=\"#\">Servicios</a><a href=\"#\">Contacto</a></nav><div class=\"ds-idioma\"><button type=\"button\" aria-pressed=\"true\">ES</button><button type=\"button\" aria-pressed=\"false\">EN</button></div></header>",
+      "css": ":host{--tapa:#14213a;--tapa-2:#1c2c4b;--tapa-linea:#2b3c5e;--tapa-texto:#c9d1e0;--oro:#c9a45c;--papel:#f3efe4;--papel-linea:#d8d0bc;--tinta:#1c2433;--suave:#535c6c;--azul:#1f4f86;--bordo:#8a2b3a;--verde:#2c6a48;--ocre:#74500a;--serif:'Instrument Serif',Georgia,serif;--sans:'Geist',system-ui,sans-serif;--mono:'Geist Mono',ui-monospace,monospace;--sello:'Archivo','Geist',sans-serif;--ease:cubic-bezier(.16,1,.3,1)} .ds-barra{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 32px;background:rgba(20,33,58,.9);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--tapa-linea);color:var(--tapa-texto);font-family:var(--sans)} .ds-marca{font-weight:600;font-size:15px;color:#fff;text-decoration:none} .ds-marca span{color:var(--oro)} .ds-barra nav{display:flex;gap:28px} .ds-barra nav a{font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--tapa-texto);transition:color .2s} .ds-barra nav a:hover{color:#fff} .ds-barra a:focus-visible,.ds-idioma button:focus-visible{outline:2px solid var(--oro);outline-offset:3px} .ds-idioma{display:flex;border:1px solid var(--tapa-linea);border-radius:999px;padding:3px} .ds-idioma button{font:600 12px/1 var(--mono);letter-spacing:.1em;color:var(--tapa-texto);background:none;border:0;border-radius:999px;padding:7px 11px;cursor:pointer;transition:background .2s,color .2s} .ds-idioma button[aria-pressed=true]{background:var(--papel);color:var(--tapa)} .ds-idioma button[aria-pressed=false]:hover{color:#fff}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Project Passport",
+    "overview": "The whole page is one passport opened spread by spread on a navy cover. Every spread is two pages of security-paper cream meeting at a gutter: the first is the data page (photo slot, bilingual data fields, signature, one serif sentence, a machine-readable zone at the foot); the rest are visa pages, where each project is entered with an inked stamp and read like a visa: what it does, a small data ficha, and a link out. The visitor never leaves the document metaphor; contact is \"applying for a visa\".\n\nDensity is that of an official document: small monospaced labels in bilingual pairs, generous paper margins, one serif voice per page. Colour comes only from the materials a passport has: the navy cover, the cream paper with a two-ink guilloche, and four stamp inks. Nothing glows, nothing is gradient-washed; depth is the physical depth of a book lying open.",
+    "keyCharacteristics": [
+      "A navy ground (the cover) with cream two-page spreads (the paper) as the only containers.",
+      "Fine two-ink guilloche (blue and oxblood waves at 11% opacity) printed into every page.",
+      "Bilingual labels (\"Apellido / Surname\") set in Geist Mono caps; ES/EN swaps copy in place.",
+      "Four stamp inks, one per project, carried from the stamp into that project's icons and accents.",
+      "Instrument Serif as the single human voice; Archivo 800 wide caps only inside stamps.",
+      "One motion: a stamp presses into the page once as it enters view."
+    ],
+    "rules": [
+      {
+        "name": "The Materials-Only Rule",
+        "body": "Every colour must be a material the passport has: cover, foil, paper, ink, or one of the four stamp inks. No new hue enters without a new material to justify it.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Ink Per Visa Rule",
+        "body": "A project owns one stamp ink, set as `--c` on its page; its stamp, check icons and service-table tag all draw from it. Ochre is reserved for unfinished work.",
+        "section": "colors"
+      },
+      {
+        "name": "The Foil Stays On The Cover Rule",
+        "body": "Gold appears only on navy. On paper, the accent is oxblood.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bilingual Field Rule",
+        "body": "Data labels print both languages, \"Spanish / English\", the way a passport does; running copy carries both languages in the markup and swaps in place.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stamp Lettering Rule",
+        "body": "Archivo wide caps are rubber-stamp lettering. They appear inside a stamp border and nowhere else.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Voice Rule",
+        "body": "Each page carries at most one serif statement; everything else is data or plain copy.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ink Has No Shadow Rule",
+        "body": "Stamps sit in the paper, never on it: multiply blend, 0.9 opacity, a turbulence displacement filter for the rubber edge, and no box-shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep every surface either cover navy or security paper; new sections are new spreads with a running head and page number.",
+      "**Do** give each new project one stamp ink and set it as `--c` on its visa page so icons and tags inherit it.",
+      "**Do** print data labels bilingually (\"Estado / Status\") in 11px mono caps, and give every visible string a `data-en` counterpart.",
+      "**Do** use a dashed stamp and Pending Ochre for anything not live yet.",
+      "**Do** honour reduced motion: stamps render at rest, smooth scrolling is off.",
+      "**Do** set evidence (screenshots, phone captures) on the paper with the laid-on shadow, captioned in mono caps."
+    ],
+    "donts": [
+      "**Don't** use Archivo wide caps outside a stamp border.",
+      "**Don't** put gold on paper or stamp inks on the cover.",
+      "**Don't** give stamps a drop shadow or replay the stamp press on scroll.",
+      "**Don't** add a colour, gradient wash or glow that is not a passport material.",
+      "**Don't** set a second serif statement on a page that already has one."
+    ]
+  }
+}

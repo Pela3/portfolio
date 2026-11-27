@@ -1,0 +1,19 @@
+# Herramientas de diseño instaladas localmente (skills de terceros y configuración de Claude)
+.claude/
+
+# Material de trabajo de impeccable (bocetos, capturas de revisión, preguntas)
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/shots/
+.impeccable/questions/
+.impeccable/fontfaces.txt
+.impeccable/config.local.json
+
+# Bocetos de conceptos
+conceptos/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+img/travel-icono.png
